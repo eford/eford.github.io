@@ -102,6 +102,7 @@ Ultimately, my research aims to improve our understanding of planet formation & 
 ## Current Opportunities
 ~~~
 <!-- ===== UPGRADE #5 — Active Right Now ===== -->
+<!--
 <div class="active-now">
   <article class="active-card">
     <span class="ac-icon" aria-hidden="true"><i class="fa-solid fa-user-graduate"></i></span>
@@ -111,6 +112,7 @@ Ultimately, my research aims to improve our understanding of planet formation & 
     <a class="ac-link" href="https://icds.psu.edu/funding/2025-ai-cluster/" aria-label="Learn about AI cluster hire">Learn more</a>
   </article>
 </div>
+-->
 
 <!--
 <div class="active-now">
