@@ -36,4 +36,4 @@ nav_items = [
 @def date_format = "U d, yyyy"
 
 <!-- Things to ignore -->
-@def ignore = ["scripts/", ".git/", ".remember/"]
+@def ignore = ["scripts/", ".git/", ".remember/", "CLAUDE.md", "Project.toml", "Manifest.toml", "package.json", "package-lock.json", "_data/"]
