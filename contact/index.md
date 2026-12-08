@@ -14,7 +14,7 @@
   <div class="contact-block">
     <h2>Contact Info</h2>
     <h3><i class="fas fa-building"></i> Office</h3>
-    <p>504 Davey Laboratory</p>
+    <p>408A Davey Laboratory</p>
 
     <h3><i class="fas fa-envelope"></i> Email</h3>
     <p><a href="mailto:ebf11@psu.edu">ebf11@psu.edu</a></p>
