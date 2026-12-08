@@ -343,6 +343,10 @@ Usage in .md:
     {{software_cards_from_dir demographics}}
 
 Maps to `_data/software/demographics/*.toml`.
+
+Further arguments are slugs of cards from other subdirectories. They go at the
+end of the same grid, so they fill its last row instead of starting a new one:
+    {{software_cards_from_dir demographics astrostats/planetsemu}}
 """
 function hfun_software_cards_from_dir(params)
     isempty(params) && return ""
@@ -368,6 +372,14 @@ function hfun_software_cards_from_dir(params)
     write(io, """<div class="card-grid">\n""")
     for (_, _, data) in entries
         write(io, software_card_html(data))
+    end
+    for slug in params[2:end]
+        path = joinpath("_data", "software", "$slug.toml")
+        if isfile(path)
+            write(io, software_card_html(TOML.parsefile(path)))
+        else
+            @warn "hfun_software_cards_from_dir: file not found — $path"
+        end
     end
     write(io, "</div>\n")
     return String(take!(io))

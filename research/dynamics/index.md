@@ -37,6 +37,12 @@ The orbital architectures of observed planetary systems encode information about
 {{publication_list "Orbital Dynamics & Planet Formation"}}
 ~~~
 
+## Software
+
+~~~
+{{software_cards astrostats/planetsemu}}
+~~~
+
 ---
 
 ~~~

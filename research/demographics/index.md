@@ -41,7 +41,7 @@ Our group develops statistical frameworks for measuring planet occurrence rates 
 ## Software
 
 ~~~
-{{software_cards_from_dir demographics}}
+{{software_cards_from_dir demographics astrostats/planetsemu}}
 ~~~
 
 ---
