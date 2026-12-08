@@ -437,7 +437,8 @@ function fetch_abstract(bibcode::AbstractString, api_key::String; delay::Float64
 
     url = "https://api.adsabs.harvard.edu/v1/search/query"
     headers = ["Authorization" => "Bearer $api_key"]
-    params  = "q=bibcode:$bibcode&fl=abstract&rows=1"
+    # A&A bibcodes contain '&', which would otherwise end the q parameter
+    params  = "q=bibcode:$(HTTP.escapeuri(bibcode))&fl=abstract&rows=1"
 
     sleep(delay)
 

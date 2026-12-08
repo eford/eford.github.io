@@ -1,0 +1,22 @@
+# GERBLS-A Rapid Box Least Squares Algorithm for Exoplanet Detection That Scales Well for Large Datasets
+
+title            = "GERBLS-A Rapid Box Least Squares Algorithm for Exoplanet Detection That Scales Well for Large Datasets"
+author           = "Ment, Kristo and Ford, Eric B. and Mahadevan, Suvrath and Fernandes, Rachel B. and Hotnisky, Andrew"
+year             = "2026"
+journal          = "AJ"
+volume           = "172"
+number           = "5"
+pages            = "249"
+month            = "nov"
+eid              = "249"
+doi              = "10.3847/1538-3881/aea0c8"
+adsurl           = "https://scixplorer.org/abs/2026AJ....172..249M"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+Box least squares (BLS) is a robust but computationally expensive method to search for transits in photometric data. Reducing its computational cost is especially relevant when scanning large datasets or conducting transit injection and recovery simulations. Greatly Expedited Revamp of BLS (GERBLS) is a software algorithm designed to substantially speed up a BLS search. It offers <inline-formula> <mml:math><mml:mi>O</mml:mi><mml:mo>(</mml:mo><mml:mi>n</mml:mi><mml:mi>log</mml:mi><mml:mi>n</mml:mi><mml:mo>)</mml:mo></mml:math> </inline-formula> runtime scaling as opposed to O(n<SUP>2</SUP>) for native brute-force BLS. GERBLS is based on a divide-and-conquer FFA that minimizes mathematically redundant operations during phase-folding. It can automatically downsample the input data at longer tested periods and yield a BLS period resolution that is close to optimal for transiting planets on circular orbits. GERBLS typically outperforms an efficient CPU-based brute-force BLS implementation by at least 10--100 times in total runtime, with a relative speedup of 600× demonstrated for a dataset consisting of 10<SUP>5</SUP> observations.
+'''
+
+tags             = []
+research_themes  = ["High-Performance Computing", "Transit Surveys"]

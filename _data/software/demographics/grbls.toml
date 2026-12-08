@@ -1,4 +1,4 @@
 name        = "Greatly Expedited Robust Box Least Squares (GRBLS)"
 url         = "https://github.com/kment/GERBLS"
-description = "lightweight fast-folding implementation of the BLS (Box Least Squares) algorithm"
+description = """lightweight fast-folding implementation of the BLS (Box Least Squares) algorithm <a href="https://github.com/eford/GERBLS.jl">(julia version)</a>"""
 sort_order  = 3

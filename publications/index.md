@@ -54,17 +54,31 @@ For an up-to-date list of publications, please see:
 ## Selected Recent Publications
 ~~~
 <div class="pub-entry">
+  <span class="pub-title">Emulating distributions of planetary system architectures</span><br>
+  <span class="pub-authors">Potter, K., Brefka, L., Bingham, D., Ford, E.B. et al.</span>
+  <span class="pub-year">(2026)</span> 
+  <span class="pub-venue">Celestial Mechanics and Dynamical Astronomy, 138, 67</span>
+</div>
+
+<div class="pub-entry">
+  <span class="pub-title">Architectures of Exoplanetary Systems. IV. A Multiplanet Model for Reproducing the Radius Valley and Intrasystem Size Similarity of Planets around Kepler's FGK Dwarfs</span><br>
+  <span class="pub-authors">He, M.Y. & Ford, E.B.</span>
+  <span class="pub-year">(2026)</span> 
+  <span class="pub-venue">ApJ, 1001, 78</span>
+</div>
+
+<div class="pub-entry">
+  <span class="pub-title">Data-driven Modeling of Telluric Features and Stellar Variability with StellarSpectraObservationFitting.jl</span><br>
+  <span class="pub-authors">Gilbertson, C., Ford, E.B. et al.</span>
+  <span class="pub-year">(2026)</span> 
+  <span class="pub-venue">AJ, 172, 269</span>
+</div>
+
+<div class="pub-entry">
   <span class="pub-title">Earths within Reach: Evaluation of Strategies for Mitigating Solar Variability using 3.5 years of NEID Sun-as-a-Star Observations</span><br>
   <span class="pub-authors">Ford, E.B. et al.</span>
   <span class="pub-year">(2024)</span> 
   <span class="pub-venue">ArXiv:2408.13318</span>
-</div>
-
-<div class="pub-entry">
-  <span class="pub-title">Data-Driven Modeling of Telluric Features and Stellar Variability with StellarSpectraObservationFitting.jl</span><br>
-  <span class="pub-authors">Gilbertson, C., Ford, E.B. et al.</span>
-  <span class="pub-year">(2024)</span> 
-  <span class="pub-venue">ArXiv:2408.17289</span>
 </div>
 
 <div class="pub-entry">

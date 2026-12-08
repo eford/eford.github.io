@@ -1,0 +1,25 @@
+# Data-driven Modeling of Telluric Features and Stellar Variability with StellarSpectraObservationFitting.jl
+
+title            = "Data-driven Modeling of Telluric Features and Stellar Variability with StellarSpectraObservationFitting.jl"
+author           = "Gilbertson, Christian and Ford, Eric B. and Halverson, Samuel and Fitzmaurice, Evan and Blake, Cullen H. and {Stef\\'ansson}, Gumundur and Mahadevan, Suvrath and Wright, Jason T. and Luhn, Jacob K. and Ninan, Joe P. and et al."
+year             = "2026"
+journal          = "AJ"
+volume           = "172"
+number           = "5"
+pages            = "269"
+month            = "nov"
+eid              = "269"
+doi              = "10.3847/1538-3881/aea69e"
+adsurl           = "https://scixplorer.org/abs/2026AJ....172..269G"
+eprint           = "2408.17289"
+archiveprefix    = "arXiv"
+primaryclass     = "astro-ph.EP"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+A significant barrier to achieving the radial velocity (RV) measurement accuracy and precision required to characterize terrestrial mass exoplanets is the existence of time-variable features in the measured spectra, from both telluric absorption and stellar variability, which affect measured line shapes and can cause apparent RV shifts. Reaching submillisecond accuracy using traditional techniques often requires avoiding lines contaminated by stellar variability and/or changing tellurics, and thus discarding a large fraction of the spectrum, lowering precision. New data-driven methods can help achieve extremely precise and accurate RVs by enabling the use of a larger fraction of the available data. While there exist methods for modeling telluric features or the stellar variability individually, there is a need for additional tools that are capable of modeling them simultaneously at the spectral level. Here, we present StellarSpectraObservationFitting.jl (SSOF), a Julia package for measuring Doppler shifts and creating data-driven models (with fast, physically motivated Gaussian Process regularization) for the time-variable spectral features for both the telluric transmission and stellar spectrum, while accounting for the wavelength-dependent instrumental line spread function. We demonstrate SSOF's state-of-the-art performance on data from the NEID spectrometer on the WIYN 3.5 m Telescope for multiple stars. We show SSOF's ability to accurately identify and characterize spectral variability, provide ~2--6× smaller photon-limited errors over the NEID CCF-based pipeline, and match the performance of SERVAL, a leading template-based pipeline, using only observed EPRV spectra.
+'''
+
+tags             = ["Radial Velocity", "Stars"]
+research_themes  = ["Astrostatistics & Astroinformatics", "High-Performance Computing", "Mitigating Stellar Variability", "Radial Velocity Surveys"]

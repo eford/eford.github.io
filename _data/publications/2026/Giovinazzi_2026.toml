@@ -1,0 +1,25 @@
+# The NEID Earth Twin Survey. IV. Confirming an 89 days, msini=10 M⊕ Planet Orbiting a Nearby Sun-like Star
+
+title            = "The NEID Earth Twin Survey. IV. Confirming an 89 days, msini=10 M⊕ Planet Orbiting a Nearby Sun-like Star"
+author           = "Giovinazzi, Mark R. and Fitzmaurice, Evan and Gupta, Arvind F. and Robertson, Paul and Mahadevan, Suvrath and Ford, Eric B. and Alvarado-Montes, Jaime A. and Bender, Chad F. and Blake, Cullen H. and Dong, Jiayin and et al."
+year             = "2026"
+journal          = "AJ"
+volume           = "171"
+number           = "5"
+pages            = "286"
+month            = "may"
+eid              = "286"
+doi              = "10.3847/1538-3881/ae48f1"
+adsurl           = "https://scixplorer.org/abs/2026AJ....171..286G"
+eprint           = "2508.18169"
+archiveprefix    = "arXiv"
+primaryclass     = "astro-ph.EP"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+We present the confirmation of HD 190360 d, a warm (<inline-formula> <mml:math><mml:mi>P</mml:mi><mml:mo>=</mml:mo><mml:mn>88.69</mml:mn><mml:msubsup><mml:mn>0</mml:mn><mml:mrow><mml:mo>−</mml:mo><mml:mn>0.049</mml:mn></mml:mrow><mml:mrow><mml:mo>+</mml:mo><mml:mn>0.051</mml:mn></mml:mrow></mml:msubsup><mml:mspace></mml:mspace><mml:mi>days</mml:mi></mml:math> </inline-formula>), low-mass (<inline-formula> <mml:math><mml:mi>m</mml:mi><mml:mi>sin</mml:mi><mml:mi>i</mml:mi><mml:mo>=</mml:mo><mml:mn>10.2</mml:mn><mml:msubsup><mml:mn>3</mml:mn><mml:mrow><mml:mo>−</mml:mo><mml:mn>0.80</mml:mn></mml:mrow><mml:mrow><mml:mo>+</mml:mo><mml:mn>0.81</mml:mn></mml:mrow></mml:msubsup><mml:mspace></mml:mspace><mml:msub><mml:mi>M</mml:mi><mml:mo>⊕</mml:mo></mml:msub></mml:math> </inline-formula>) planet orbiting the nearby (d = 16.0 pc), Sun-like (G7) star HD 190360. We detect HD 190360 d at high statistical significance even though its radial velocity (RV) semiamplitude is only K = 1.48 ± 0.11 m s<SUP>−1</SUP>. Such low-amplitude signals are often challenging to confirm due to potential confusion with low-amplitude stellar signals. The HD 190360 system previously had two known planets: the 1.7 M<SUB>J</SUB> (true mass) HD 190360 b on a 7.9 yr orbit and the 21 M<SUB>⊕</SUB>(minimum mass) HD 190360 c on a 17.1 days orbit. Here, we present an in-depth analysis of the HD 190360 planetary system that comprises more than 30 yr of RV measurements and absolute astrometry from the Hipparcos and Gaia spacecraft. Our analysis uses more than 1400 RVs, including nearly 100 from NEID. The proper motion anomaly as measured by these two astrometric missions solves for the dynamical mass of HD 190360 b and contributes to our understanding of the overall system architecture, while the long baseline of RVs enables the robust characterization of HD 190360 c and confirms the discovery of HD 190360 d.
+'''
+
+tags             = ["Dynamics", "NEID", "Radial Velocity", "Stars"]
+research_themes  = ["Planetary Architectures", "Radial Velocity Surveys"]

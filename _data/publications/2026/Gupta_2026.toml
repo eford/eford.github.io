@@ -1,0 +1,23 @@
+# The NEID Earth Twin Survey. VI. Discovery of a Low-Mass Planet Orbiting HD 126053 and RV Signals Near the Rotation Periods of HD 168009 and HD 10780
+
+title            = "The NEID Earth Twin Survey. VI. Discovery of a Low-Mass Planet Orbiting HD 126053 and RV Signals Near the Rotation Periods of HD 168009 and HD 10780"
+author           = "Gupta, Arvind F. and Logsdon, Sarah E. and Luhn, Jacob K. and Fitzmaurice, Evan and Mahadevan, Suvrath and Robertson, Paul and Ford, Eric B. and Bender, Chad F. and Giovinazzi, Mark R. and Halverson, Samuel and et al."
+year             = "2026"
+journal          = "arXiv e-prints"
+pages            = "arXiv:2609.32097"
+month            = "sep"
+eid              = "arXiv:2609.32097"
+doi              = "10.48550/arXiv.2609.32097"
+adsurl           = "https://scixplorer.org/abs/2026arXiv260932097G"
+eprint           = "2609.32097"
+archiveprefix    = "arXiv"
+primaryclass     = "astro-ph.EP"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+Extreme precision radial velocity (EPRV) spectrographs are making strides in extending the limits of radial velocity exoplanet detection. Perhaps the best evidence for this is how readily EPRV instruments are facilitating the discovery and detailed characterization of small-amplitude planetary signals around stars that have already been intensively monitored for decades with less stable instruments. In this paper, we use data from the ongoing NEID Earth Twin Survey (NETS) to detect and confirm the planet HD 126053 b (P=10.91 d), which is among the least massive planets (m sin i = 3.60 m M_⊕) around solar-type stars within 25 pc. We then jointly characterize the known planet HD 168009 b (P=15.14 d; m sin i = 8.64 M_⊕) orbiting a solar analog along with a previously unreported signal at 27.8 d which we tentatively attribute to rotational modulation of stellar activity (P_rot = 30.1 d). We also analyze and discuss periodic RV variations in HD 10780 arising from a combination of rotationally-modulated activity and a long-term activity cycle. We discuss HD 126053 b and HD 168009 b in the context of the broader small planet population and our sensitivity to long-period planets in these systems, and we comment on our capacity to disambiguate planet-induced and activity-induced radial velocity signals. HD 126053 is exceptionally RV-quiet, making it a promising target for continued RV monitoring in search of low-mass exoplanets in the habitable zone.
+'''
+
+tags             = ["NEID", "Radial Velocity", "Stars"]
+research_themes  = ["Exoplanet Surveys", "Mitigating Stellar Variability", "Radial Velocity Surveys"]

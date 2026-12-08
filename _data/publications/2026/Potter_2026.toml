@@ -1,0 +1,22 @@
+# Emulating distributions of planetary system architectures
+
+title            = "Emulating distributions of planetary system architectures"
+author           = "Potter, Ky and Brefka, Lucas and Bingham, Derek and Ford, Eric B. and Moran, Kelly R. and Stenning, David C."
+year             = "2026"
+journal          = "Celestial Mechanics and Dynamical Astronomy"
+volume           = "138"
+number           = "6"
+pages            = "67"
+month            = "nov"
+eid              = "67"
+doi              = "10.1007/s10569-026-10340-z"
+adsurl           = "https://scixplorer.org/abs/2026CeMDA.138...67P"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+Inferring the distribution of exoplanetary system architectures from survey data increasingly relies on forward modeling with N-body simulations, but the computational cost of these models makes rigorous statistical inference impractical. We develop a statistical emulator for the distribution of outcomes of planet formation simulations, enabling fast conditional sampling in place of expensive integrations. The emulator targets the joint distribution of detected multiplicity and three observables derived from neighboring planet pairs: orbital period ratios, period-normalized transit duration ratios, and orbital spacing in mutual Hill radii. Our approach combines a calibrated model for multiplicity, flexible regression models for conditional distributions, dependence modeling in a transformed probability space, and methods to capture rare events in the tails. We introduce diagnostics to assess calibration, dependence preservation, and reproduction of rare events. The resulting emulator accurately captures heteroskedasticity, dependence structure, and tail behavior of the simulator outputs while reducing computational cost by several orders of magnitude relative to direct N-body simulation. This framework enables integration of detailed dynamical models into simulation-based inference for exoplanet populations.
+'''
+
+tags             = ["Demographics", "Dynamics"]
+research_themes  = ["Astrostatistics & Astroinformatics", "Exoplanet Demographics", "Orbital Dynamics & Planet Formation", "Planetary Architectures"]

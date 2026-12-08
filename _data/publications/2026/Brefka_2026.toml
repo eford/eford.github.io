@@ -1,0 +1,25 @@
+# Effects of pebble accretion isolation mass on observable exoplanet properties
+
+title            = "Effects of pebble accretion isolation mass on observable exoplanet properties"
+author           = "Brefka, Lucas and Dawson, Rebekah I. and MacDonald, Mariah G. and Sandhaus, Phoebe and Ford, Eric B."
+year             = "2026"
+journal          = "MNRAS"
+volume           = "552"
+number           = "1"
+pages            = "stag1555"
+month            = "oct"
+eid              = "stag1555"
+doi              = "10.1093/mnras/stag1555"
+adsurl           = "https://scixplorer.org/abs/2026MNRAS.552g1555B"
+eprint           = "2608.13639"
+archiveprefix    = "arXiv"
+primaryclass     = "astro-ph.EP"
+adsnote          = "Provided by the SAO/NASA Astrophysics Data System"
+entrytype        = "article"
+
+abstract         = '''
+The Kepler Mission has discovered a plethora of planetary systems with super-Earth-sized planets. These systems exhibit many properties, from widely spaced planets with non-negligible eccentricities and inclinations, to tightly spaced, coplanar, and nearly circular multiplanet systems. The observable properties of these systems, such as planet--planet spacings, multiplicity, and orbital morphology, can be strongly influenced by the initial conditions of formation. These conditions affect the early growth of planetary embryos in the gas disc phase through pebble and/or planetesimal accretion, which then affects the planets' final growth during the giant impact stage. In this work, we investigate how assumptions of different limiting embryo isolation masses during early stages of planet formation affect the final properties of super-Earth planets within the inner disc, comparing our mock observed results to each other, as well as to the Kepler sample. We test several models of pebble accretion isolation mass, including pebble isolation, flow isolation, and migration feedback isolation, and otherwise adopt the same parameters for the gas disc. We find that while each model can match at least one distribution of observables in the Kepler catalogue, they fall short of matching all distributions simultaneously, even with extreme reweighting. Our inability to match all observations suggests that the initial conditions and/or modelled effects in our simulations that we held fixed should be investigated. This exploration sheds light on how planetary systems evolve and the processes that influence the wide range of system parameters we observe today, helping place our own Solar system in context.
+'''
+
+tags             = ["Demographics", "Dynamics", "Kepler"]
+research_themes  = ["Exoplanet Demographics", "Orbital Dynamics & Planet Formation", "Planetary Architectures"]
